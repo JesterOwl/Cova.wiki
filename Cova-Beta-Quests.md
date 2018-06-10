@@ -1,4 +1,4 @@
-### Cova Beta Quests
+# Cova Beta Quests
 
 Here will be a collection of every quest as well as information to for access. 
 
@@ -11,7 +11,7 @@ Here will be a collection of every quest as well as information to for access.
 
 The basic main quest that follows the storyline of the lore in Cova.
 
-# 1. Finding Leo
+### 1. Finding Leo
 **Tl;Dr:** The player connects to the server and is prompted to start a quest from a bat. The player then must explore the castle and find Leonel.
 
 **Objective:**
