@@ -19,4 +19,4 @@ Stage 1: Find Leonel
 
 **Complete when:** Player finds Leonel and speaks to him.
 
-Rewards: (TBD)
+**Rewards:** (TBD)
