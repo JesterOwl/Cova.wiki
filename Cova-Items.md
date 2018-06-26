@@ -18,7 +18,7 @@ The Standard Issue for all players. (Common)
 * Unbreaking 5
 * Wood Sword
 
-## Dungeon 1 Items
+## Dungeon 1 Rare Items
 
 ### The Bruised Chest Piece
 
