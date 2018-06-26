@@ -1,11 +1,18 @@
 # Cova Items
 
 ## Cova Alpha Items
-
+> Rarities: Common --> Unusual --> Remarkable
 ### Militia Armor Set
 
-The standard issue for all players.
+The Standard Issue for all players. (Common)
 
 **Stats**
-* unbreakable
+* Unbreakable
 * Leather Set
+
+### Rugged Sword
+
+The Standard Issue for all players. (Common)
+
+**Stats**
+* Unbreaking 5
