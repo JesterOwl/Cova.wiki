@@ -1,7 +1,7 @@
 # Cova Items
 
 ## Cova Alpha Items
-> Rarities: Common --> Unusual --> Remarkable
+> Rarities: Common --> Unusual --> Remarkable --> Spectacular
 ### Militia Armor Set
 
 The Standard Issue for all players. (Common)
