@@ -36,3 +36,14 @@ Maybe it has an effect on the spiders? (Remarkable)
 * Stone Sword
 * Unbreaking 2
 * Bane of Arthropods 2
+
+## Dungeon 1 Armor
+
+### Cassius Armor Set
+
+The first gear of Cassius. (Unusual) 
+
+**Stats**
+* Leather Armor Set
+* Protection 1  (Chestplate is Protection 2)
+* Unbreaking 3
